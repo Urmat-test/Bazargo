@@ -1,0 +1,25 @@
+{
+  "items": [
+    {
+      "id": "partner-listing-0001",
+      "title": "Демо өнөктөш товар",
+      "description": "Бул мисал гана. Чыныгы өнөктөш өзүнүн туура маалыматтарын берет.",
+      "price": 12500,
+      "category": "Телефондор",
+      "imageUrl": "https://cdn.partner.example/images/item-0001.jpg",
+      "city": "Бишкек",
+      "condition": "Жаңы",
+      "listingType": "Товар",
+      "stock": 1,
+      "sourceUrl": "https://feeds.partner.example/listings/partner-listing-0001",
+      "contactPhone": "+996700000000",
+      "contactPhoneConsent": false,
+      "attributes": {
+        "brand": "Demo",
+        "model": "Example"
+      },
+      "negotiable": false,
+      "status": "active"
+    }
+  ]
+}

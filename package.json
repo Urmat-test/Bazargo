@@ -1,0 +1,37 @@
+{
+  "name": "bazargo-marketplace",
+  "version": "3.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "concurrently \"npm run server\" \"npm run client\"",
+    "server": "node server/src/index.js",
+    "client": "vite --host 0.0.0.0",
+    "build": "vite build",
+    "start": "NODE_ENV=production node server/src/index.js",
+    "check": "node --check server/src/index.js && node --check server/src/db.js && node --check server/src/importer.js"
+  },
+  "dependencies": {
+    "@reduxjs/toolkit": "^2.5.0",
+    "bcryptjs": "^2.4.3",
+    "better-sqlite3": "^11.10.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "jsonwebtoken": "^9.0.2",
+    "lucide-react": "^0.468.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-redux": "^9.2.0",
+    "react-router-dom": "^6.28.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.4",
+    "concurrently": "^9.1.2",
+    "vite": "^6.0.7"
+  },
+  "description": "Multi-category marketplace with partner feed importer, admin analytics and ads management",
+  "engines": {
+    "node": ">=22 <23"
+  }
+}
